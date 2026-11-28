@@ -48,7 +48,7 @@ const portfolioContent = {
     {
       "id": "monte",
       "sector": "finance",
-      "name": "Monte Carlo Engine",
+      "name": "Monte Carlo Portfolio Risk & Derivatives Simulator",
       "jp": "不確実性を可視化する",
       "kind": "PORTFOLIO RISK & DERIVATIVES",
       "image": "project-monte.webp",
@@ -71,7 +71,7 @@ const portfolioContent = {
     {
       "id": "tvm",
       "sector": "finance",
-      "name": "TVM Study Desk",
+      "name": "Financial Mathematics & Cash-Flow Modeling Toolkit (TVM Study Desk)",
       "jp": "お金と時間",
       "kind": "FINANCIAL MATHEMATICS WORKBOOK",
       "image": "project-tvm.webp",
