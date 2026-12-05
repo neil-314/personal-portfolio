@@ -1,6 +1,6 @@
 # Neil Pai | Portfolio
 
-A concise, responsive personal portfolio covering selected projects, work experience, academic research, leadership, education, professional learning, photography, and interests.
+A compact, multi-page personal portfolio with a current-work dashboard, selected projects and research, background, and personal interests.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
@@ -15,14 +15,16 @@ python3 -m http.server 8000 --directory .vercel-public
 
 Open http://localhost:8000.
 
-## Site files
+## Pages and assets
 
-- `index.html` contains the portfolio and section navigation.
-- `base.css` contains the responsive page styles.
-- `assets/project-*.webp` contains project interface previews.
-- `assets/certificates/` contains linked learning records.
-- `build-public.mjs` copies only page assets into `.vercel-public`.
+- `index.html` is the home page with current work and recent completions.
+- `work.html` contains projects and research.
+- `background.html` contains experience, education, leadership, and courses.
+- `off-hours.html` covers photography and personal interests.
+- `base.css` contains shared styles and responsive layouts.
+- `assets/` contains project previews, a profile image, and certificate records.
+- `build-public.mjs` prepares the files served by Vercel.
 
 ## Vercel
 
-`vercel.json` builds the static site with `node build-public.mjs` and serves `.vercel-public`.
+`vercel.json` builds the site with `node build-public.mjs` and serves `.vercel-public`.
