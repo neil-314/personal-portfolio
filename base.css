@@ -136,13 +136,10 @@ figure, p, h1, h2, h3 { margin-top: 0; }
 .credential-grid a { color: var(--mint); font-size: 8px; white-space: nowrap; }
 .credential-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px 9px; }
 
-.outside-layout { display: grid; grid-template-columns: minmax(0,1fr) 215px; align-items: start; gap: 60px; padding: 22px 0 42px; border-top: 1px solid var(--line); }
+.outside-layout { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: 28px; padding: 22px 0 42px; border-top: 1px solid var(--line); }
 .outside-copy { display: grid; grid-template-columns: 180px 1fr; gap: 24px; }
 .outside-copy > p { max-width: 530px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .outside-copy .work-actions { grid-column: 2; margin-top: -8px; }
-.travel-photo { width: 205px; margin: 0; padding: 7px; border: 1px solid var(--line); background: var(--panel); transform: rotate(1deg); }
-.travel-photo img { width: 189px; height: 156px; object-fit: cover; object-position: 47% 42%; filter: saturate(.72); }
-.travel-photo figcaption { display: flex; justify-content: space-between; padding: 9px 0 3px; color: var(--quiet); font-family: var(--mono); font-size: 7px; letter-spacing: .08em; }
 .outside-facts { display: grid; grid-template-columns: repeat(4,1fr); border-block: 1px solid var(--line); }
 .outside-facts article { min-height: 132px; padding: 17px 15px; border-right: 1px solid var(--line); }
 .outside-facts article:first-child { padding-left: 0; }
@@ -169,11 +166,8 @@ figure, p, h1, h2, h3 { margin-top: 0; }
   .research-block, .resume-section { grid-template-columns: 145px 1fr; gap: 15px; }
   .resume-entries article { grid-template-columns: 118px minmax(0,1fr); gap: 14px; }
   .membership-note { grid-template-columns: 118px 1fr; gap: 14px; }
-  .outside-layout { grid-template-columns: 1fr 170px; gap: 25px; }
   .outside-copy { grid-template-columns: 1fr; gap: 14px; }
   .outside-copy .work-actions { grid-column: 1; margin-top: 0; }
-  .travel-photo { width: 170px; }
-  .travel-photo img { width: 154px; height: 140px; }
   .language-strip { grid-template-columns: 145px 1fr; gap: 15px; }
 }
 @media (max-width: 570px) {
@@ -213,7 +207,6 @@ figure, p, h1, h2, h3 { margin-top: 0; }
   .membership-note { grid-template-columns: 1fr; gap: 4px; }
   .credential-grid { grid-template-columns: 1fr; }
   .outside-layout { grid-template-columns: 1fr; gap: 22px; }
-  .travel-photo { grid-row: 1; justify-self: end; }
   .outside-facts { grid-template-columns: 1fr 1fr; }
   .outside-facts article { min-height: 118px; border-bottom: 1px solid var(--line); }
   .outside-facts article:nth-child(2) { border-right: 0; }
