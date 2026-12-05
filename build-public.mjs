@@ -18,12 +18,12 @@ for(const file of [
   'index.html',
   'base.css',
   'favicon.svg',
-  'assets/neil-wildlife.webp',
   'assets/project-income.webp',
   'assets/project-logpose.webp',
   'assets/project-monte.webp',
   'assets/project-tvm.webp',
-  'assets/views/neil-paris-portrait.webp'
+  'assets/certificates/ai-productivity.pdf',
+  'assets/certificates/whmis-2023.pdf'
 ]) copy(file);
 
-console.log('Public website prepared in '+output);
+console.log('Public portfolio prepared in '+output);
