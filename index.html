@@ -1,16 +1,117 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore Neil Pai’s work through a 360-degree illustrated Tokyo with local time and weather. Software, finance, research, and photography."><meta name="theme-color" content="#101829"><title>Neil Pai / Tokyo, all around</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="stations.css?v=fuji13"><link rel="stylesheet" href="scene360.css?v=fuji13"></head><body>
-<a class="skip" href="#destinations">Skip to destinations</a>
-<header class="view-header"><a class="view-brand" href="#" aria-label="Neil Pai home"><span class="name-mark">NP</span><span>NEIL PAI<small>TOKYO / A PERSONAL VIEWPOINT</small></span></a><button class="index-button" data-destination="index">Destination guide <span lang="ja">道案内 ☰</span></button></header>
-<main class="view-main"><div id="city-view" class="city-view"><div id="city-canvas" tabindex="0" role="region" aria-label="Interactive 360-degree illustrated Tokyo. Drag to look around. Left and right arrows turn; up and down arrows or W and S walk in street view. Plus and minus zoom."></div><div class="scene-shade"></div><div id="landmark-layer"></div><div class="scene-loading" id="scene-loading">Opening the view <span lang="ja">東京を眺める</span></div></div>
-<div class="view-intro"><span>東京 / A CITY IN MOTION</span><h1>A city to explore.<br>A little about me.</h1><p>Drag to look around. Find a landmark.<br>See where it takes you.</p></div>
-<div class="tokyo-live"><span>TOKYO NOW <span lang="ja">東京の今</span></span><strong id="tokyo-time">--:-- JST</strong><span id="tokyo-weather">Checking weather</span><small id="weather-updated">Refreshes automatically</small><a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather: Open-Meteo ↗</a><details class="fuji-outlook"><summary>FUJI OUTLOOK <span lang="ja">富士山</span><span id="fuji-status">Checking conditions</span></summary><p id="fuji-detail">Weather near Kawaguchiko</p><small id="fuji-updated">Refreshes every 15 minutes</small><p class="fuji-note">Weather guide, not a confirmed sighting from Tokyo.</p><a href="https://www2.city.fuji.shizuoka.jp/livecamera/index.htm" target="_blank" rel="noopener">Official Fuji live camera ↗</a></details></div><section id="street-navigation" class="street-navigation" aria-label="Explore Tokyo streets" hidden><div class="street-picker-row"><label for="street-picker">CHOOSE A STREET <span lang="ja">街を歩く</span></label><button id="next-street" title="Go to the next street" aria-label="Next street">Next street ↗</button></div><select id="street-picker" aria-label="Street location"></select><div class="street-walk"><button id="walk-back" aria-label="Walk backward">↓ Back</button><span id="street-position" aria-live="off"></span><button id="walk-forward" aria-label="Walk forward">Forward ↑</button></div><small>Drag to look · ↑ ↓ or W / S to walk</small></section><div class="view-controls"><button id="street-view" aria-pressed="false" title="Descend into the shopping street">Street / 街路</button><button id="turn-left" aria-label="Turn left">←</button><span id="heading-readout" aria-live="off">02 / 06</span><button id="turn-right" aria-label="Turn right">→</button><span class="control-divider"></span><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-in" aria-label="Zoom in">+</button></div>
-<div class="scene-caption">TOKYO VIEWPOINT <span>360°</span><button data-destination="viewpoint" aria-label="About this view">i</button></div>
-<p class="photo-location" id="photo-location"></p><div class="scene-help" id="scene-help">DRAG TO LOOK AROUND <span>↔</span> CHOOSE A LANDMARK TO ENTER</div>
-<nav class="destination-dock" id="destinations" aria-label="Look toward a destination"></nav>
-<button class="hello-button" data-destination="contact">Say hello <span lang="ja">連絡 ↗</span></button>
-</main><dialog id="destination-dialog" class="destination-dialog" aria-labelledby="station-title">
-<div class="station-shell"><header class="station-top"><button class="station-home" data-go="index" aria-label="Open destination guide">東京 <span>TOKYO INDEX</span></button><div class="station-location" id="station-location"></div><button class="destination-close" aria-label="Return to the viewpoint">Back to view <span>×</span></button></header>
-<div class="station-body"><aside class="station-rail" aria-label="Destination route"><div class="rail-heading">YOUR ROUTE <span lang="ja">道案内</span></div><nav id="station-route"></nav></aside><section class="station-main" id="station-main" tabindex="-1"></section></div><footer class="station-footer"><span>NEIL PAI / ONTARIO, CANADA</span><button data-go="contact">Get in touch <span lang="ja">連絡 ↗</span></button></footer></div>
-</dialog>
-<dialog id="case-dialog" aria-labelledby="case-title"><button class="case-close" aria-label="Close project story">×</button><div id="case-body"></div></dialog>
-<noscript><div class="noscript">This photographic tour needs JavaScript. Contact Neil at paineil.1008@gmail.com.</div></noscript><script src="content.js?v=certs16"></script><script src="stations.js?v=travel15"></script><script type="module" src="scene360.js?v=shibuya18"></script><script type="module" src="fuji-outlook.js?v=fuji13"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Neil Pai is a Waterloo Math/FARM student building practical projects across software, finance, and data.">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Neil Pai — Projects &amp; Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Neil Pai home"><span class="brand-mark">NP</span><span>Neil Pai</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Math · Finance · Technology</p>
+        <h1 id="hero-title">Hi, I’m Neil.<br><span>I like making</span><br>useful things.</h1>
+        <p class="hero-copy">I’m a Math/FARM student at the University of Waterloo interested in building clear, practical tools with software and data.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">See selected work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/views/neil-paris-portrait.webp" alt="Neil Pai" fetchpriority="high">
+        <div class="photo-note"><strong>Curious by default.</strong> Usually learning, building, or planning the next trip.</div>
+      </div>
+    </section>
+
+    <div class="quick-facts wrap" aria-label="At a glance">
+      <div class="fact"><span class="fact-label">Studying</span><strong>Math/FARM at Waterloo</strong></div>
+      <div class="fact"><span class="fact-label">Based in</span><strong>Ontario, Canada</strong></div>
+      <div class="fact"><span class="fact-label">Interested in</span><strong>Finance, software &amp; data</strong></div>
+    </div>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">Selected work</p><h2 id="projects-title">A few things I’ve built.</h2></div>
+        <p>Personal projects where I’ve explored finance, software, and the ideas connecting them.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-image"><img src="assets/project-income.webp" alt="IncomeLens project preview" loading="lazy"></div>
+          <div class="project-info">
+            <p class="project-type">Finance · Software</p>
+            <h3>IncomeLens</h3>
+            <p>A financial-data prototype that turns transactions into clearer income patterns and cash-flow summaries.</p>
+            <div class="project-stack">Python · FastAPI · Plaid Sandbox</div>
+            <div class="project-links"><a href="https://incomelens-olive.vercel.app" target="_blank" rel="noopener noreferrer">View project ↗</a><a href="https://github.com/neil-314/incomelens" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/project-logpose.webp" alt="Log Pose Companion project preview" loading="lazy"></div>
+          <div class="project-info">
+            <p class="project-type">Software · Product</p>
+            <h3>Log Pose Companion</h3>
+            <p>A progress-aware logbook for anime and manga, with recaps, quizzes, discovery, and spoiler controls.</p>
+            <div class="project-stack">Next.js · JavaScript · Supabase</div>
+            <div class="project-links"><a href="https://log-pose-companion.vercel.app" target="_blank" rel="noopener noreferrer">View project ↗</a><a href="https://github.com/neil-314/log-pose-companion" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/project-monte.webp" alt="Monte Carlo simulator project preview" loading="lazy"></div>
+          <div class="project-info">
+            <p class="project-type">Finance · Modeling</p>
+            <h3>Monte Carlo Simulator</h3>
+            <p>Simulates equity paths, correlated portfolios, option prices, and downside-risk measures.</p>
+            <div class="project-stack">Python · NumPy · Pandas · SciPy</div>
+            <div class="project-links"><a href="https://neil-314.github.io/Monte-Carlo-Engine/" target="_blank" rel="noopener noreferrer">View project ↗</a><a href="https://github.com/neil-314/Monte-Carlo-Engine" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/project-tvm.webp" alt="TVM Study Desk project preview" loading="lazy"></div>
+          <div class="project-info">
+            <p class="project-type">Finance · Learning</p>
+            <h3>TVM Study Desk</h3>
+            <p>A finance workbook for understanding time value of money through practice and worked steps.</p>
+            <div class="project-stack">React · TypeScript · Vite</div>
+            <div class="project-links"><a href="https://tvm-study-desk.vercel.app/" target="_blank" rel="noopener noreferrer">View project ↗</a><a href="https://github.com/neil-314/finance-tvm-solver" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-layout wrap">
+        <div><p class="section-kicker">A little about me</p><h2 id="about-title">Numbers, ideas, and making them useful.</h2></div>
+        <div class="about-copy">
+          <p>I’m studying Mathematics with a focus in Financial Analysis and Risk Management at the University of Waterloo. I enjoy taking a question that feels complicated and finding a clear way to work through it.</p>
+          <p>Outside class, I’ve worked as a swim instructor and lifeguard, tutored mathematics, and led student groups. I’m also into soccer, travel, and wildlife photography.</p>
+          <div class="about-tags" aria-label="Interests"><span>Financial modeling</span><span>Software projects</span><span>Research</span><span>Photography</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <div><p class="section-kicker">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>Always happy to talk about projects, ideas, or opportunities.</p></div>
+      <div class="contact-links">
+        <a href="mailto:paineil.1008@gmail.com">Email ↗</a>
+        <a href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/neil-314" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><span>© 2026 Neil Pai</span><span>Made in Ontario, Canada</span></footer>
+</body>
+</html>
