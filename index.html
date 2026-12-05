@@ -1,164 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Neil Pai — University of Waterloo Math/FARM student. Selected work in software, finance, and research, plus experience and interests.">
-  <meta name="theme-color" content="#f8f7f3">
-  <title>Neil Pai | Portfolio</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="base.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Neil Pai — Math/FARM student at the University of Waterloo, building software and finance projects.">
+  <meta name="theme-color" content="#101722"><title>Neil Pai — Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="base.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner wrap">
-      <a class="brand" href="#top" aria-label="Neil Pai, home"><span class="brand-mark">NP</span><span>Neil Pai</span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#projects">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#research">Research</a>
-        <a href="#about">About</a>
-        <a class="contact-nav" href="#contact">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">NP</span><span>NEIL PAI<small>PERSONAL INDEX</small></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="background.html">Background</a><a href="off-hours.html">Off hours</a>
+    </nav>
+    <a class="header-contact" href="mailto:paineil.1008@gmail.com">Say hello <span>↗</span></a>
+  </div></header>
 
-  <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-main">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> Neil Pai <span class="eyebrow-divider">/</span> Ontario, Canada</p>
-        <h1 id="hero-title">Mathematics,<br>finance &amp; software.</h1>
-        <p class="hero-copy">I’m a Math/FARM student at the University of Waterloo. I like working through complex questions and building practical tools that make the answers easier to explore.</p>
-        <div class="hero-actions">
-          <a class="button-primary" href="#projects">Selected work <span aria-hidden="true">↓</span></a>
-          <a class="quiet-link" href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
+  <main id="main" class="wrap">
+    <section class="home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-light"></span> Waterloo, Ontario <span class="sep">/</span> Math · Finance · Software</p>
+        <h1>Hi, I’m Neil.<br><em>I build things</em><br>and work out why.</h1>
+        <p class="intro">I study Mathematics with a focus in Financial Analysis and Risk Management at the University of Waterloo. This is a small index of what I’m building, learning, and doing outside class.</p>
+        <div class="hero-actions"><a class="button" href="work.html">Explore my work <span>↗</span></a><a class="plain-link" href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
       </div>
-      <aside class="hero-note" aria-label="A few details about Neil">
-        <div class="note-top"><span>AT A GLANCE</span><span>01 — 04</span></div>
-        <div class="note-line"><span>01</span><strong>Math/FARM</strong><small>University of Waterloo</small></div>
-        <div class="note-line"><span>02</span><strong>25+ countries</strong><small>Travelled so far</small></div>
-        <div class="note-line"><span>03</span><strong>3 of 7</strong><small>New Seven Wonders visited</small></div>
-        <div class="note-signoff">Curiosity travels well.</div>
-      </aside>
+      <figure class="profile-card">
+        <img src="assets/profile.webp" alt="Neil Pai on a trip in Italy" fetchpriority="high">
+        <figcaption><span>FROM THE TRAVEL ARCHIVE</span><span>NP — 01</span></figcaption>
+      </figure>
     </section>
 
-    <div class="focus-strip">
-      <div class="wrap focus-inner"><span>Areas I keep coming back to</span><p>Financial modelling <i></i> Useful software <i></i> Clear communication <i></i> Wildlife photography</p></div>
-    </div>
-
-    <section class="content-section wrap" id="projects" aria-labelledby="projects-title">
-      <div class="section-label"><span>01</span><span>Selected work</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="projects-title">Projects</h2><p>Personal builds at the intersection of finance, software, and learning.</p></div>
-        <div class="project-list">
-          <article class="project-row">
-            <a class="project-thumb" href="https://incomelens-olive.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open IncomeLens"><img src="assets/project-income.webp" alt="IncomeLens interface preview" loading="lazy"></a>
-            <div class="project-copy"><div class="project-meta"><span>Finance / Software</span><span>01</span></div><h3>IncomeLens</h3><p>A financial-data prototype for exploring income sources, recurring deposits, and monthly cash flow.</p><p class="stack">Python · FastAPI · Plaid Sandbox</p><div class="link-row"><a href="https://incomelens-olive.vercel.app" target="_blank" rel="noopener noreferrer">Live project ↗</a><a href="https://github.com/neil-314/incomelens" target="_blank" rel="noopener noreferrer">Source ↗</a></div></div>
-          </article>
-          <article class="project-row">
-            <a class="project-thumb" href="https://log-pose-companion.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Log Pose Companion"><img src="assets/project-logpose.webp" alt="Log Pose Companion interface preview" loading="lazy"></a>
-            <div class="project-copy"><div class="project-meta"><span>Software / Product</span><span>02</span></div><h3>Log Pose Companion</h3><p>A progress-aware One Piece logbook with recaps, quizzes, discovery, and spoiler controls.</p><p class="stack">Next.js · JavaScript · Supabase</p><div class="link-row"><a href="https://log-pose-companion.vercel.app" target="_blank" rel="noopener noreferrer">Live project ↗</a><a href="https://github.com/neil-314/log-pose-companion" target="_blank" rel="noopener noreferrer">Source ↗</a></div></div>
-          </article>
-          <article class="project-row">
-            <a class="project-thumb" href="https://neil-314.github.io/Monte-Carlo-Engine/" target="_blank" rel="noopener noreferrer" aria-label="Open Monte Carlo simulator"><img src="assets/project-monte.webp" alt="Monte Carlo simulator interface preview" loading="lazy"></a>
-            <div class="project-copy"><div class="project-meta"><span>Finance / Modeling</span><span>03</span></div><h3>Monte Carlo Simulator</h3><p>Explores equity paths, correlated portfolios, option prices, and downside-risk measures.</p><p class="stack">Python · NumPy · Pandas · SciPy</p><div class="link-row"><a href="https://neil-314.github.io/Monte-Carlo-Engine/" target="_blank" rel="noopener noreferrer">Live project ↗</a><a href="https://github.com/neil-314/Monte-Carlo-Engine" target="_blank" rel="noopener noreferrer">Source ↗</a></div></div>
-          </article>
-          <article class="project-row">
-            <a class="project-thumb" href="https://tvm-study-desk.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TVM Study Desk"><img src="assets/project-tvm.webp" alt="TVM Study Desk interface preview" loading="lazy"></a>
-            <div class="project-copy"><div class="project-meta"><span>Finance / Education</span><span>04</span></div><h3>TVM Study Desk</h3><p>A finance workbook for learning time value of money through practice and worked steps.</p><p class="stack">React · TypeScript · Vite</p><div class="link-row"><a href="https://tvm-study-desk.vercel.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a><a href="https://github.com/neil-314/finance-tvm-solver" target="_blank" rel="noopener noreferrer">Source ↗</a></div></div>
-          </article>
-        </div>
-      </div>
+    <section class="now-grid" aria-label="Current and recent work">
+      <article class="status-panel current-panel">
+        <div class="panel-top"><span class="eyebrow">01 / CURRENTLY WORKING ON</span><span class="live-dot" aria-label="Current"></span></div>
+        <h2>Study, build, repeat.</h2>
+        <div class="status-item"><span class="status-index">A</span><div><strong>Math/FARM at Waterloo</strong><p>First-year coursework in mathematics, finance, and programming.</p></div></div>
+        <div class="status-item"><span class="status-index">B</span><div><strong>IncomeLens &amp; Log Pose Companion</strong><p>Ongoing personal software projects, shaped around finance and the things I’m into.</p></div></div>
+        <a class="panel-link" href="background.html">More about my background <span>↗</span></a>
+      </article>
+      <article class="status-panel recent-panel">
+        <div class="panel-top"><span class="eyebrow">02 / RECENTLY COMPLETED</span><span class="panel-date">2026</span></div>
+        <h2>Built and shipped.</h2>
+        <a class="recent-item" href="work.html#monte"><span><strong>Monte Carlo Simulator</strong><small>Portfolio risk &amp; derivatives</small></span><span class="arrow">↗</span></a>
+        <a class="recent-item" href="work.html#tvm"><span><strong>TVM Study Desk</strong><small>Financial math learning tool</small></span><span class="arrow">↗</span></a>
+        <a class="panel-link" href="work.html">See all work <span>↗</span></a>
+      </article>
     </section>
 
-    <section class="content-section wrap" id="experience" aria-labelledby="experience-title">
-      <div class="section-label"><span>02</span><span>Professional</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="experience-title">Experience</h2><p>Work built around teaching, responsibility, and helping people make progress.</p></div>
-        <div class="timeline">
-          <article class="timeline-row"><time>Mar 2024 — Aug 2026</time><div><h3>Swim Instructor &amp; Lifeguard</h3><p class="organization">City of Mississauga</p><p>Led group and private lessons, made time-sensitive safety decisions, and communicated progress with swimmers and families.</p></div></article>
-          <article class="timeline-row"><time>Aug 2023 — Apr 2025</time><div><h3>Private Mathematics Tutor</h3><p class="organization">Independent</p><p>Worked one-on-one with students, building tailored practice plans and explaining solutions in clear, repeatable steps.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section wrap" id="research" aria-labelledby="research-title">
-      <div class="section-label"><span>03</span><span>Questions explored</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="research-title">Research</h2><p>Student investigations across mathematics, experimental science, and literature.</p></div>
-        <div class="research-list">
-          <article><div><h3>Golf-ball trajectories</h3><span>IB Mathematics AA HL · Calculus · TrackMan data</span></div><p>Modelled how launch angle changes a shot’s height and carry, then compared the results with PGA Tour data.</p></article>
-          <article><div><h3>Thermal efficiency</h3><span>IB Physics HL · Calorimetry</span></div><p>Tested a nichrome immersion heater across five trials; measured average efficiency of 62.41% ± 6.73%.</p></article>
-          <article><div><h3>Reaction kinetics</h3><span>IB Chemistry HL · Experimental analysis</span></div><p>Investigated reaction behaviour across five acetic-acid concentrations.</p></article>
-          <article><div><h3>Ambition, freedom &amp; control</h3><span>Comparative literary research</span></div><p>Compared themes in <em>Lord of the Flies</em> and <em>One Piece</em>.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section wrap" id="leadership" aria-labelledby="leadership-title">
-      <div class="section-label"><span>04</span><span>Community</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="leadership-title">Leadership &amp; involvement</h2><p>Organizing groups, building learning communities, and making it easier for people to participate.</p></div>
-        <div class="leadership-list">
-          <article><div><h3>STEM Club</h3><span>President &amp; Executive · 2023–2026</span></div><p>Led a 30-member student group focused on technical learning, programming, competitions, and recurring initiatives.</p></article>
-          <article><div><h3>Canadian Economics Olympiad</h3><span>Competition Director · 2025–2026</span></div><p>Organized review and competition preparation for about 25 participants.</p></article>
-          <article><div><h3>Physics Club</h3><span>Director of Logistics · 2025–2026</span></div><p>Coordinated club sessions and supported a peer-tutoring network.</p></article>
-          <article><div><h3>Common Cents Xavier / Target Alpha Canada</h3><span>Executive · 2023–2025; member · 2022–2023</span></div><p>Contributed to finance education, stock pitches, company analysis, and investment discussions.</p></article>
-        </div>
-        <div class="campus-note"><span>WATERLOO, NOW</span><p>Data Science Club · Actuarial Science Club · Poker Studies Club · Quant Club · Photography Club Discord <span>Claude Builder Club — applied</span></p></div>
-      </div>
-    </section>
-
-    <section class="content-section wrap" id="education" aria-labelledby="education-title">
-      <div class="section-label"><span>05</span><span>Education</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="education-title">Education</h2><p>Academic foundations in mathematics, financial analysis, and the physical sciences.</p></div>
-        <div class="education-list">
-          <article><time>2026 — Present</time><div><h3>University of Waterloo</h3><p class="organization">Bachelor of Mathematics · Math/FARM · Honours Co-op</p><p>President’s Scholarship of Distinction; Gateway Great Hearts &amp; Minds Higher Education Scholarship.</p></div></article>
-          <article><time>Completed June 2026</time><div><h3>St. Francis Xavier Secondary School</h3><p class="organization">IB Diploma &amp; Ontario Secondary School Diploma</p><p>97% Grade 12 average · Ontario Scholar · French as a Second Language Certificate. IB Higher Level Mathematics AA, Physics, and Chemistry.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section wrap" id="learning" aria-labelledby="learning-title">
-      <div class="section-label"><span>06</span><span>Ongoing learning</span></div>
-      <div class="section-content">
-        <div class="section-heading"><h2 id="learning-title">Courses &amp; certifications</h2><p>A few recent courses and credentials related to finance, communication, AI, and safety.</p></div>
-        <div class="credential-list">
-          <article><div><h3>Bloomberg Market Concepts</h3><span>Bloomberg for Education · Oct 2026</span></div><a href="https://portal.bloombergforeducation.com/certificates/nPdNKD5tzT2VieoFqK2Q6ApZ" target="_blank" rel="noopener noreferrer">Verify ↗</a></article>
-          <article><div><h3>AI Fluency, Agent Skills &amp; Subagents</h3><span>Anthropic · May 2026</span></div><div class="credential-links"><a href="https://verify.skilljar.com/c/vfthdvg5h7z3" target="_blank" rel="noopener noreferrer">AI Fluency ↗</a><a href="https://verify.skilljar.com/c/x2dezrwkk5r6" target="_blank" rel="noopener noreferrer">Agent Skills ↗</a><a href="https://verify.skilljar.com/c/mn3acnz8jgrg" target="_blank" rel="noopener noreferrer">Subagents ↗</a></div></article>
-          <article><div><h3>AI for productivity &amp; business writing</h3><span>LinkedIn Learning · Oct 2026</span></div><div class="credential-links"><a href="assets/certificates/ai-productivity.pdf" target="_blank" rel="noopener noreferrer">Productivity ↗</a><a href="assets/certificates/business-writing-ai.pdf" target="_blank" rel="noopener noreferrer">Business writing ↗</a></div></article>
-          <article><div><h3>WHMIS</h3><span>AIX Safety · 2023</span></div><a href="assets/certificates/whmis-2023.pdf" target="_blank" rel="noopener noreferrer">View record ↗</a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section wrap" id="photography" aria-labelledby="photography-title">
-      <div class="section-label"><span>07</span><span>Outside the screen</span></div>
-      <div class="section-content photography-content">
-        <div class="section-heading"><h2 id="photography-title">Photography</h2><p>A different kind of project: paying attention, being patient, and getting the frame right.</p></div>
-        <div class="photo-feature">
-          <div class="photo-index">64 <span>photographs</span></div>
-          <div><p>I photograph wildlife, landscapes, water, and architecture while travelling. I also built a small C program that turns my photo catalogue into a fast, accessible website.</p><div class="link-row"><a href="https://photography-portfolio-sigma-ochre.vercel.app" target="_blank" rel="noopener noreferrer">Photography portfolio ↗</a><a href="https://github.com/neil-314/photography-portfolio" target="_blank" rel="noopener noreferrer">Gallery source ↗</a></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section" id="about" aria-labelledby="about-title">
-      <div class="wrap about-layout">
-        <div><p class="section-kicker">A little more personal</p><h2 id="about-title">Curious beyond the coursework.</h2></div>
-        <div class="about-copy"><p>Outside school and projects, I’m usually following soccer, travelling, or taking wildlife photos. I’ve visited more than 25 countries and three of the New Seven Wonders so far.</p><p>English is my first language; I can also hold a conversation in French.</p><div class="interest-line"><span>Soccer</span><span>Travel</span><span>Wildlife photography</span><span>One Piece</span><span>Pokémon</span></div></div>
-      </div>
-    </section>
-
-    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title">
-      <div><p class="section-kicker">Contact</p><h2 id="contact-title">Let’s connect.</h2><p>For projects, ideas, or opportunities, reach me here.</p></div>
-      <div class="contact-links"><a href="mailto:paineil.1008@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/neil-314" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+    <section class="home-route" aria-label="Explore the site">
+      <div class="route-label"><span>OPEN A SECTION</span><span>03 — 05</span></div>
+      <a class="route-item" href="work.html"><span class="route-no">03</span><span><strong>Work &amp; research</strong><small>Software, finance projects, and questions I’ve explored</small></span><span class="arrow">↗</span></a>
+      <a class="route-item" href="background.html"><span class="route-no">04</span><span><strong>Experience &amp; education</strong><small>Work, leadership, studies, and recent learning</small></span><span class="arrow">↗</span></a>
+      <a class="route-item" href="off-hours.html"><span class="route-no">05</span><span><strong>Off hours</strong><small>Photography, travel, soccer, and the rest</small></span><span class="arrow">↗</span></a>
     </section>
   </main>
 
-  <footer class="site-footer wrap"><span>Neil Pai · Ontario, Canada</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="site-footer wrap"><span>Neil Pai <span class="footer-dot">●</span> Ontario, Canada</span><span><a href="mailto:paineil.1008@gmail.com">Email</a><a href="https://github.com/neil-314" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/neil-pai/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></footer>
 </body>
 </html>
