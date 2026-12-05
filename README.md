@@ -1,6 +1,6 @@
 # Neil Pai | Portfolio
 
-A compact, multi-page personal portfolio with a current-work dashboard, selected projects and research, background, and personal interests.
+A multi-page portfolio styled as personal field notes, with current work, selected projects and research, background, and personal interests.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
