@@ -1,6 +1,6 @@
-# Neil Pai — Personal Portfolio
+# Neil Pai | Portfolio
 
-A simple, responsive portfolio featuring a short introduction, selected software and finance projects, a brief background section, and contact links.
+A concise, responsive personal portfolio covering selected projects, work experience, academic research, leadership, education, professional learning, photography, and interests.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
@@ -17,13 +17,12 @@ Open http://localhost:8000.
 
 ## Site files
 
-- `index.html` contains the page content and navigation.
-- `base.css` contains all page styles and responsive layouts.
-- `assets/` contains project preview images and the profile photo.
-- `build-public.mjs` copies only the files used by the public page into `.vercel-public`.
+- `index.html` contains the portfolio and section navigation.
+- `base.css` contains the responsive page styles.
+- `assets/project-*.webp` contains project interface previews.
+- `assets/certificates/` contains linked learning records.
+- `build-public.mjs` copies only page assets into `.vercel-public`.
 
 ## Vercel
 
 `vercel.json` builds the static site with `node build-public.mjs` and serves `.vercel-public`.
-
-The repository also retains source files from the earlier Tokyo portfolio experiment. They are not loaded or included in the public build.
