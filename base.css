@@ -15,3 +15,26 @@ html.scroll-enabled .field-card{opacity:var(--reveal,0);transform:translateY(var
 @media(max-width:850px){.field-card{width:270px;min-height:135px;padding:15px}.field-card strong{font-size:14px}.field-center{width:min(390px,46%)}.field-center>p{font-size:12px}.field-photo{width:76px;height:104px}.current-layout{grid-template-columns:1fr 1fr;gap:14px}.page-content,.site-footer{width:calc(100% - 40px)}.stamp-waterloo{width:80px;height:94px}}
 @media(max-width:600px){.zoom-track{height:160vh;min-height:920px}.zoom-world{width:calc(100vw - 24px);height:min(720px,calc(100svh - 40px));min-height:530px}.field-center{top:45%;width:82%;padding:6px}.field-center h2{font-size:clamp(54px,16vw,76px)}.field-center>p{max-width:320px;font-size:12px}.field-insight{margin-top:12px}.field-insight p{font-size:10px}.field-card{width:43%;min-height:92px;padding:10px}.field-card strong{font-size:11px}.field-card>span:last-child{font-size:8px}.field-education{top:6%;left:3%}.field-experience{top:6%;right:3%}.field-hobbies{bottom:6%;left:3%}.field-work{right:3%;bottom:6%}.field-current{bottom:2%;width:42%;min-height:90px}.field-stamp,.field-token,.field-doodle{display:none}.field-photo{width:54px;height:72px}.field-photo span{font-size:5px}.field-photo-messi{top:47%;left:3%}.field-photo-japan{top:47%;right:3%}.field-location{right:7px;bottom:7px;font-size:6px}.scroll-cue{bottom:12px;font-size:6px}.center-links{gap:17px;margin-top:10px}.center-links a{font-size:10px}.page-content,.site-footer{width:calc(100% - 32px)}.content-section{padding:42px 0}.current-layout{grid-template-columns:1fr}.current-card{min-height:0;padding:21px}.current-image{min-height:205px}.course-row{grid-template-columns:1fr;gap:7px;padding:14px}.course-row .eyebrow{margin:0}.work-grid,.education-grid,.experience-grid,.certifications ul{grid-template-columns:1fr}.involvement-card{grid-column:auto}.work-card,.education-card,.experience-card{padding:18px}.certifications li{font-size:10px}.certifications li small{font-size:9px}.skills{display:block}.skills .eyebrow{margin-bottom:7px}.site-footer{display:grid;gap:7px}.loader-shell{padding:20px;min-height:calc(100svh - 36px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Simplified intro and progress-only opening. */
+.loader-screen{position:fixed;z-index:140;inset:0;display:grid;place-items:center;padding:24px;background:var(--bg);transition:opacity .5s ease,visibility .5s ease}
+.loader-screen.is-finished{opacity:0;visibility:hidden;pointer-events:none}
+.loader-shell{display:block;width:min(500px,100%);min-height:0;padding:0;border:0;background:transparent}
+.loader-reading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 16px;color:var(--ink);font-size:17px;line-height:1.4}
+.loader-reading strong{flex:none;color:var(--gold);font:400 28px var(--serif);font-variant-numeric:tabular-nums}
+.loader-track{height:3px;overflow:hidden;background:#ffffff20}
+.loader-track span{display:block;width:0;height:100%;background:var(--gold);transition:width .08s linear}
+.field-card{width:300px;min-height:126px;padding:22px}
+.field-card strong{font-size:18px}
+.field-label,.field-card>span:last-child{display:none}
+.local-time{margin:12px auto 0!important;color:var(--muted);font-size:12px!important;letter-spacing:0}
+.local-time span{padding:0 5px;color:var(--gold)}
+.course-label{grid-row:span 2;color:var(--muted);font-size:12px}
+.course-row small{display:none}
+.work-type{color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:0;text-transform:none}
+.certifications .eyebrow,.skills .eyebrow{color:var(--muted);font:600 13px var(--sans);letter-spacing:0;text-transform:none}
+.certifications li{font-size:12px}.certifications li small{font-size:11px}
+.site-footer{font-size:10px}.site-footer small{font-size:9px;line-height:1.65}
+@media(max-width:600px){.course-label{grid-row:auto}.loader-reading{font-size:15px}.loader-reading strong{font-size:25px}}
+
+.experience-dates{margin:0 0 8px;color:var(--muted);font-size:12px;letter-spacing:0}
