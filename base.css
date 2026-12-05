@@ -38,3 +38,33 @@ html.scroll-enabled .field-card{opacity:var(--reveal,0);transform:translateY(var
 @media(max-width:600px){.course-label{grid-row:auto}.loader-reading{font-size:15px}.loader-reading strong{font-size:25px}}
 
 .experience-dates{margin:0 0 8px;color:var(--muted);font-size:12px;letter-spacing:0}
+
+
+/* Entry step and responsive field spacing. */
+.welcome-screen{z-index:120;opacity:0;visibility:hidden;pointer-events:none}
+.welcome-screen.is-ready{opacity:1;visibility:visible;pointer-events:auto}
+.welcome-screen.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.loader-screen{z-index:140}
+.location-note{transition:opacity .18s linear}
+.field-stamp.stamp-canada{width:auto;height:auto;min-height:34px;justify-content:flex-start}
+.stamp-location{display:flex;flex-direction:column;gap:2px;white-space:nowrap}
+.stamp-location time{color:var(--gold);font:10px var(--sans);letter-spacing:0}
+@media(max-width:1050px) and (min-width:601px){
+  .field-card{width:26%;min-height:118px;padding:16px}
+  .field-card strong{font-size:15px}
+  .field-current{width:28%;min-height:112px}
+  .field-center{width:min(430px,46%)}
+  .field-center>p{font-size:13px}
+  .field-education{left:4%}
+  .field-experience{right:4%}
+  .field-hobbies{left:4%}
+  .field-work{right:4%}
+}
+@media(max-width:600px){
+  .stamp-canada{display:flex;top:27%;left:calc(50% - 55px)}
+  .field-card{width:43%;min-height:92px;padding:10px}
+  .field-card strong{font-size:11px}
+  .field-current{width:42%;min-height:90px}
+  .field-center{width:82%}
+  .field-center>p{font-size:12px}
+}
