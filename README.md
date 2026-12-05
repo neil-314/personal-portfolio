@@ -1,17 +1,17 @@
 # Neil Pai | Portfolio
 
-A concise personal portfolio about mathematics, finance, software, and the interests that shape how I think.
+A dark editorial portfolio for my work in mathematics, finance, and software, with separate pages for projects, experience, and personal interests.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
 ## Pages
 
-- `index.html`: introduction, current work, recent completions, and one featured project.
-- `work.html`: active projects, completed projects, and research.
-- `background.html`: education, experience, leadership, and certifications.
-- `off-hours.html`: football, travel, wildlife photography, and other interests.
+- `index.html`: introduction, current work, recent completions, and featured IncomeLens project.
+- `work.html`: IncomeLens, equity research, Monte Carlo simulation, photography, and thermal-efficiency research.
+- `background.html`: education, experience, leadership, certifications, awards, and skills.
+- `off-hours.html`: soccer, travel, photography, One Piece, and Pokémon.
 - `base.css`: shared responsive design system.
-- `assets/`: project previews, portrait, and linked certificates.
+- `assets/`: selected project previews and a linked certificate.
 
 ## Run locally
 
