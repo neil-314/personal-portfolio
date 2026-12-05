@@ -1,17 +1,17 @@
-# Neil Pai | The Numbers Game
+# Neil Pai | Portfolio
 
-A finance and football-inspired portfolio with a matchday-style home page and separate pages for work, background, and off-pitch interests.
+A concise personal portfolio about mathematics, finance, software, and the interests that shape how I think.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
 ## Pages
 
-- `index.html`: current work and recent completions.
-- `work.html`: projects and research.
-- `background.html`: experience, education, leadership, and certifications.
-- `off-hours.html`: football, Barça, photography, and personal interests.
-- `base.css`: shared styles.
-- `assets/`: project previews, profile photo, and linked certificates.
+- `index.html`: introduction, current work, recent completions, and one featured project.
+- `work.html`: active projects, completed projects, and research.
+- `background.html`: education, experience, leadership, and certifications.
+- `off-hours.html`: football, travel, wildlife photography, and other interests.
+- `base.css`: shared responsive design system.
+- `assets/`: project previews, portrait, and linked certificates.
 
 ## Run locally
 
@@ -22,6 +22,6 @@ python3 -m http.server 8000 --directory .vercel-public
 
 Open http://localhost:8000.
 
-## Vercel
+## Deployment
 
-`vercel.json` builds the static site with `node build-public.mjs` and serves `.vercel-public`.
+`vercel.json` runs `node build-public.mjs` and serves the generated `.vercel-public` directory.
