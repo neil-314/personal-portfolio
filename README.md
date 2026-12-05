@@ -1,6 +1,6 @@
 # Neil Pai | Portfolio
 
-A compact dark portfolio with a quiet Barça-inspired accent, a short scroll narrative, and separate pages for selected work, education, experience, and personal interests.
+A dark, one-page portfolio built around a Barça-inspired pitch. The opening view pulls back as you scroll to reveal selected work, education, experience, and personal interests; supporting pages add detail.
 
 **Live portfolio:** [neil-pai.vercel.app](https://neil-pai.vercel.app/)
 
