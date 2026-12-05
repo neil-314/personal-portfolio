@@ -101,6 +101,8 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 4px; }
 .credential-list > article { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 18px; padding-block: 12px; border-top: 1px solid var(--rule); }
 .credential-list h3 { margin: 0 0 4px; font-size: 13px; }
 .credential-list > article > a { white-space: nowrap; }
+.credential-links { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px 13px; }
+.credential-links a { color: var(--green); font-size: 10px; font-weight: 700; white-space: nowrap; }
 
 .photo-feature { display: grid; grid-template-columns: 140px 1fr; gap: 25px; padding: 22px 0 3px; border-top: 1px solid var(--rule); }
 .photo-index { color: var(--green); font-family: var(--display); font-size: 43px; letter-spacing: -.06em; line-height: 1; }
