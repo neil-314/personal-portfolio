@@ -68,3 +68,34 @@ html.scroll-enabled .field-card{opacity:var(--reveal,0);transform:translateY(var
   .field-center{width:82%}
   .field-center>p{font-size:12px}
 }
+
+
+/* Keep the center destination centered through scroll transforms. */
+html.scroll-enabled .field-current{transform:translate(-50%,var(--rise,18px))}
+html.scroll-enabled .field-current:hover{transform:translate(-50%,-3px)}
+.field-current{left:50%}
+.field-photo{width:118px;height:154px}
+.field-photo span{padding:18px 6px 7px;background:linear-gradient(transparent,#080a0ff2 45%);font:600 9px var(--sans);letter-spacing:0;text-align:center}
+.stamp-canada img{width:30px;height:20px}
+.stamp-location{font:8px var(--sans);letter-spacing:.02em}
+.stamp-location time{font-size:10px;font-weight:600}
+.stamp-waterloo{top:2%;left:calc(50% - 70px);width:140px;height:142px;flex-direction:column;gap:3px;padding:7px;background:transparent}
+.stamp-waterloo img{width:100%;height:112px;max-height:none}
+.stamp-waterloo span,.stamp-barca span{font:600 9px var(--sans);letter-spacing:0}
+.stamp-barca{top:37%;left:80%;width:92px;height:82px;flex-direction:column;gap:4px;padding:6px}
+.stamp-barca img{width:48px;height:48px}
+.token-ib{width:76px;min-height:72px;gap:4px;padding:6px;flex-direction:column}
+.token-ib img{width:42px;height:42px}
+.token-ib span,.token-hat span,.token-umbreon span,.token-lucario span{font:600 8px var(--sans);letter-spacing:0}
+.token-hat{width:76px;min-height:62px;padding:5px;flex-direction:column}
+.token-hat svg{width:58px;height:36px}
+.token-umbreon,.token-lucario{width:80px;min-height:80px;gap:2px;padding:5px;flex-direction:column;background:#11141aef}
+.token-umbreon img,.token-lucario img{width:58px;height:58px}
+.doodle-camera svg{width:46px;height:38px}
+.doodle-calculator svg{width:36px;height:44px}
+@media(max-width:600px){
+  .field-current{bottom:23%;width:42%;min-height:82px}
+  .field-photo{width:68px;height:95px}
+  .field-photo span{padding:13px 3px 5px;font-size:7px}
+  .stamp-canada{width:auto;min-height:32px}
+}
