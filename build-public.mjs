@@ -22,7 +22,7 @@ for(const file of [
   'assets/project-logpose.webp',
   'assets/project-monte.webp',
   'assets/project-tvm.webp',
-  'assets/certificates/ai-productivity.pdf',
+  'assets/certificates/ai-productivity.pdf',\n  'assets/certificates/business-writing-ai.pdf',
   'assets/certificates/whmis-2023.pdf'
 ]) copy(file);
 
