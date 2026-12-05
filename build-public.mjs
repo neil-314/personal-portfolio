@@ -15,14 +15,13 @@ function copy(file){
 }
 
 for(const file of [
-  'index.html',
-  'base.css',
-  'favicon.svg',
-  'assets/project-income.webp',
-  'assets/project-logpose.webp',
-  'assets/project-monte.webp',
-  'assets/project-tvm.webp',
-  'assets/certificates/ai-productivity.pdf',\n  'assets/certificates/business-writing-ai.pdf',
+  'index.html','work.html','background.html','off-hours.html',
+  'base.css','favicon.svg',
+  'assets/profile.webp',
+  'assets/project-income.webp','assets/project-logpose.webp',
+  'assets/project-monte.webp','assets/project-tvm.webp',
+  'assets/certificates/ai-productivity.pdf',
+  'assets/certificates/business-writing-ai.pdf',
   'assets/certificates/whmis-2023.pdf'
 ]) copy(file);
 
