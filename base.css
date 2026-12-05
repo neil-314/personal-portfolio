@@ -184,12 +184,12 @@ figure, p, h1, h2, h3 { margin-top: 0; }
   .brand-mark { width: 30px; height: 30px; }
   .brand > span:last-child { font-size: 9px; }
   .brand small { font-size: 7px; }
-  .home-hero { grid-template-columns: 1fr 116px; gap: 13px; padding-block: 52px 35px; }
+  .home-hero { grid-template-columns: 1fr; gap: 20px; padding-block: 52px 35px; }
   .hero-copy h1 { font-size: clamp(38px, 10vw, 53px); }
   .hero-copy .eyebrow { flex-wrap: wrap; font-size: 7px; gap: 6px; }
   .intro { font-size: 11px; line-height: 1.7; }
-  .profile-card { width: 116px; padding: 5px; }
-  .profile-card img { width: 104px; height: 145px; }
+  .profile-card { width: 116px; padding: 5px; justify-self: end; margin-top: -3px; }
+  .profile-card img { width: 104px; height: 128px; }
   .profile-card figcaption { font-size: 5px; }
   .hero-actions { gap: 12px; flex-wrap: wrap; }
   .button { padding: 9px 10px; font-size: 9px; }
